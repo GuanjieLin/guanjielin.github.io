@@ -71,6 +71,21 @@ $dark-text-color            : #e5e7eb;
 $dark-border-color          : #2a2f36;
 $dark-code-background       : #20242a;
 
+/* Text-only colors (kept separate from $primary-color / $info-color, which also drive UI elements) */
+$heading-text-color         : #111111;
+$body-text-color            : #292929;
+$link-text-color            : #222222;
+$link-text-color-hover      : #000000;
+$nav-text-color             : #333333;
+$meta-text-color            : #666666;
+
+$dark-heading-text-color    : #f5f5f5;
+$dark-body-text-color       : #e0e0e0;
+$dark-link-text-color       : #eeeeee;
+$dark-link-text-color-hover : #ffffff;
+$dark-nav-text-color        : #e5e5e5;
+$dark-meta-text-color       : #aaaaaa;
+
 $primary-color              : #2563a8;
 $success-color              : #62c462;
 $warning-color              : #f89406;
@@ -102,11 +117,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
-$link-color-hover           : mix(#000, $link-color, 25%);
+$link-color                 : $link-text-color;
+$link-color-hover           : $link-text-color-hover;
 $link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$masthead-link-color        : $nav-text-color;
+$masthead-link-color-hover  : $link-text-color-hover;
 
 
 /*

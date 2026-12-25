@@ -21,25 +21,25 @@ redirect_from:
 
 I am Guanjie Lin (林冠杰), currently a PhD student in Computer Science at the University of Massachusetts Boston (UMass Boston), under the mentorship of Prof. [Yinxin Wan](https://www.cs.umb.edu/~ywan/). I received my Bachelor of Engineering degree in Computer Science from Foshan University in June 2024. Previously, I served as a Research Intern at the Shenzhen Key Lab for ICN and Blockchain Technologies (ICNLAB), Shenzhen Graduate School, Peking University, mentored by Prof. [Kai Lei](https://www.icnlab.cn/?page_id=6360) from December 2021 through most of my undergraduate studies.
 
-My primary research interests include Future Internet architectures, Blockchain, and Computer Networks related to Large Language Models (LLMs).
+My research interests include Computer Networks, LLM Systems, and AI Agents.
 
 
 <span class='anchor' id='educations'></span>
 
 # <i class="fas fa-graduation-cap section-icon" aria-hidden="true"></i> Educations
-- **Ph.D.** in Computer Science  Jan 2025 - Now
+- **Ph.D.** in Computer Science  <span class="text-date">Jan 2025 - Now</span>
 
   University of Massachusetts Boston, United States
 
-- **B.E.** in Computer Science  Sept 2020 - June 2024
+- **B.E.** in Computer Science  <span class="text-date">Sept 2020 - June 2024</span>
 
   Foshan University, China
 
 <span class='anchor' id='news'></span>
 
 # <i class="fas fa-newspaper section-icon" aria-hidden="true"></i> News
-- *2026.03*: &nbsp; Our paper *"Behavioral Consistency and Transparency Analysis on Large Language Model API Gateways"* has been accepted by **IMC 2026** Cycle 1!
-- *2025.01*: &nbsp; I am excited to join UMass Boston and begin my PhD journey, working closely with Prof. Yinxin Wan. 
+- *2026.03*{:.text-date}: &nbsp; Our paper *"Behavioral Consistency and Transparency Analysis on Large Language Model API Gateways"* has been accepted by **IMC 2026** Cycle 1!
+- *2025.01*{:.text-date}: &nbsp; I am excited to join UMass Boston and begin my PhD journey, working closely with Prof. Yinxin Wan. 
 
 
 
@@ -99,7 +99,7 @@ My primary research interests include Future Internet architectures, Blockchain,
 
 # <i class="fas fa-award section-icon" aria-hidden="true"></i> Honors and Awards
 
-- *2023.12* **Silver Award (Bonus: $30,000 HKD) at the 2023 Web 3.0 Innovation Hackathon**, Hong Kong, China
+- *2023.12*{:.text-date} **Silver Award (Bonus: $30,000 HKD) at the 2023 Web 3.0 Innovation Hackathon**, Hong Kong, China
 
   
 

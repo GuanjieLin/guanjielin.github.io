@@ -12,7 +12,7 @@ body {
   padding: 0;
   padding-bottom: 0em;
   background: $body-color;
-  color: $text-color;
+  color: $body-text-color;
   font-family: $global-font-family;
   line-height: 1.65;
   text-rendering: optimizeLegibility;
@@ -29,7 +29,7 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.2;
   font-family: $header-font-family;
   font-weight: 700;
-  color: $text-color;
+  color: $heading-text-color;
   letter-spacing: -0.02em;
 }
 
@@ -252,7 +252,7 @@ figure {
 
 figcaption {
   margin-bottom: 0.5em;
-  color: mix(#fff, $text-color, 25%);
+  color: $meta-text-color;
   font-family: $caption-font-family;
   font-size: $type-size-6;
 
