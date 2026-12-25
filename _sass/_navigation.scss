@@ -201,7 +201,7 @@
     border: 0;
     border-radius: $border-radius;
     outline: none;
-    background-color: $info-color;
+    background-color: $icon-color;
     color: #fff;
     cursor: pointer;
     z-index: 1000; // Ensure it's below theme switcher
@@ -211,7 +211,7 @@
     box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
     
     &:hover {
-      background-color: darken($info-color, 8%);
+      background-color: #000;
       box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
     }
     
@@ -258,7 +258,7 @@
         right: 0.7rem;
         bottom: 0.2rem;
         height: 2px;
-        background: $info-color;
+        background: $icon-color;
         width: auto;
         -webkit-transition: $global-transition;
         transition: $global-transition;
