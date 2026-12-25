@@ -110,6 +110,33 @@ h1:before, .anchor:before {
     border-radius: 999px;
 }
 
+/* ===== News Module ===== */
+
+/* Collapsed by default to the latest item; without JavaScript every item stays visible */
+.news {
+  margin-bottom: 1.5em;
+}
+
+.news-toggle {
+  display: none;
+}
+
+.js .news-toggle {
+  display: inline-flex;
+}
+
+@media screen {
+  .js .news-list:not(.news-expanded) > li:nth-child(n + 2) {
+    display: none;
+  }
+}
+
+@media print {
+  .js .news-toggle {
+    display: none;
+  }
+}
+
 /* ===== Publications Module ===== */
 
 .pub-list {

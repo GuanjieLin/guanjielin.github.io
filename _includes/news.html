@@ -1,0 +1,19 @@
+{% assign news_items = site.data.news | sort: "date" | reverse %}
+<div class="news">
+<ul class="news-list" id="news-list">
+{% for item in news_items %}
+<li><em class="text-date">{{ item.date | slice: 0, 7 | append: "-01" | date: "%b %Y" }}</em>: &nbsp; {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+{% endfor %}
+</ul>
+{% if news_items.size > 1 %}
+<button type="button" class="pub-btn news-toggle" aria-expanded="false" aria-controls="news-list" onclick="newsToggle(this)">Show more</button>
+{% endif %}
+</div>
+
+<script>
+function newsToggle(btn) {
+  var expanded = document.getElementById('news-list').classList.toggle('news-expanded');
+  btn.setAttribute('aria-expanded', expanded);
+  btn.textContent = expanded ? 'Show less' : 'Show more';
+}
+</script>
