@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Guanjie LIN"
+title: "Guanjie Lin"
 excerpt: ""
 author_profile: true
 redirect_from: 
@@ -19,29 +19,23 @@ redirect_from:
 
 # <i class="fas fa-user section-icon" aria-hidden="true"></i> About Me
 
-I am Guanjie Lin (林冠杰), currently a PhD student in Computer Science at the University of Massachusetts Boston (UMass Boston), under the mentorship of Prof. [Yinxin Wan](https://www.cs.umb.edu/~ywan/). I received my Bachelor of Engineering degree in Computer Science from Foshan University in June 2024. Previously, I served as a Research Intern at the Shenzhen Key Lab for ICN and Blockchain Technologies (ICNLAB), Shenzhen Graduate School, Peking University, mentored by Prof. [Kai Lei](https://www.icnlab.cn/?page_id=6360) from December 2021 through most of my undergraduate studies.
+I am a Ph.D. student in Computer Science at the University of Massachusetts Boston (UMass Boston), advised by Prof. [Yinxin Wan](https://www.cs.umb.edu/~ywan/).
 
-My research interests include Computer Networks, LLM Systems, and AI Agents.
+My research interests include **Computer Networks**, **LLM Systems**, and **AI Agents**.
 
-
-<span class='anchor' id='educations'></span>
-
-# <i class="fas fa-graduation-cap section-icon" aria-hidden="true"></i> Educations
-- **Ph.D.** in Computer Science  <span class="text-date">Jan 2025 - Now</span>
-
-  University of Massachusetts Boston, United States
-
-- **B.E.** in Computer Science  <span class="text-date">Sept 2020 - June 2024</span>
-
-  Foshan University, China
+Previously, I was a research intern at the Shenzhen Graduate School of Peking University, advised by Prof. [Kai Lei](https://www.icnlab.cn/?page_id=6360). I received my B.E. in Computer Science from Foshan University in 2024.
 
 <span class='anchor' id='news'></span>
 
 # <i class="fas fa-newspaper section-icon" aria-hidden="true"></i> News
-- *2026.03*{:.text-date}: &nbsp; Our paper *"Behavioral Consistency and Transparency Analysis on Large Language Model API Gateways"* has been accepted by **IMC 2026** Cycle 1!
-- *2025.01*{:.text-date}: &nbsp; I am excited to join UMass Boston and begin my PhD journey, working closely with Prof. Yinxin Wan. 
 
+{% include news.html %}
 
+<span class='anchor' id='publications'></span>
+
+# <i class="fas fa-file-alt section-icon" aria-hidden="true"></i> Publications
+
+{% include publications.html %}
 
 <span class='anchor' id='experience'></span>
 
@@ -53,13 +47,10 @@ My research interests include Computer Networks, LLM Systems, and AI Agents.
     <div class="timeline-content">
       <div class="timeline-header">
         <h3 class="timeline-title">Graduate Assistant</h3>
-        <span class="timeline-date">Jan 2025 – Now</span>
+        <span class="timeline-date">Jan 2025 – Present</span>
       </div>
       <div class="timeline-company">Department of Computer Science, University of Massachusetts Boston</div>
-      <div class="timeline-location">Boston, United States</div>
-      <div class="timeline-description">
-        <p></p>
-      </div>
+      <div class="timeline-location">Boston, MA, USA</div>
     </div>
   </div>
 
@@ -67,54 +58,37 @@ My research interests include Computer Networks, LLM Systems, and AI Agents.
     <div class="timeline-content">
       <div class="timeline-header">
         <h3 class="timeline-title">Research Intern</h3>
-        <span class="timeline-date">Dec 2021 – Sept 2024</span>
+        <span class="timeline-date">Dec 2021 – Sep 2024</span>
       </div>
       <div class="timeline-company">
         <a href="http://www.icnlab.cn/">Shenzhen Key Lab for ICN and Blockchain Technologies (ICNLAB)</a>, Shenzhen Graduate School, Peking University
       </div>
       <div class="timeline-location">Shenzhen, China</div>
-      <div class="timeline-description">
-        <p></p>
-      </div>
     </div>
   </div>
 </div>
 </div>
 
-<span class='anchor' id='publications'></span>
+<span class='anchor' id='education'></span>
 
-# <i class="fas fa-file-alt section-icon" aria-hidden="true"></i> Publications 
+# <i class="fas fa-graduation-cap section-icon" aria-hidden="true"></i> Education
 
-{% include publications.html %}
+- **Ph.D.** in Computer Science  <span class="text-date">Jan 2025 – Present</span>
 
-<span class='anchor' id='services'></span>
+  University of Massachusetts Boston, MA, USA
 
-# <i class="fas fa-hands-helping section-icon" aria-hidden="true"></i> Services
+- **B.E.** in Computer Science  <span class="text-date">Sep 2020 – Jun 2024</span>
+
+  Foshan University, China
+
+<span class='anchor' id='academic-service'></span>
+
+# <i class="fas fa-hands-helping section-icon" aria-hidden="true"></i> Academic Service
 
 - STPC of ACM IMC 2026
-
-
 
 <span class='anchor' id='honors-and-awards'></span>
 
 # <i class="fas fa-award section-icon" aria-hidden="true"></i> Honors and Awards
 
-- *2023.12*{:.text-date} **Silver Award (Bonus: $30,000 HKD) at the 2023 Web 3.0 Innovation Hackathon**, Hong Kong, China
-
-  
-
-
-
-
-
-<div style="height:300px"></div>
-
-
-
-
-<div style="height:300px"></div>
-
-<div style="height:300px"></div>
-
-
----
+- *Dec 2023*{:.text-date} **Silver Award (Bonus: $30,000 HKD) at the 2023 Web 3.0 Innovation Hackathon**, Hong Kong, China

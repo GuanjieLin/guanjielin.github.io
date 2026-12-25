@@ -1,0 +1,14 @@
+# =============================================================================
+# News Data File
+# Add new items here in any order: the page sorts them by date (newest first),
+# shows only the latest one, and reveals the rest with "Show more".
+#   - date:  "YYYY-MM", or "YYYY-MM-DD" to order items within the same month.
+#            Keep the quotes. Displayed as e.g. "Mar 2026".
+#   - text:  the news text (Markdown supported)
+# =============================================================================
+
+- date: "2026-03"
+  text: 'Our paper *"Behavioral Consistency and Transparency Analysis on Large Language Model API Gateways"* has been accepted by **IMC 2026** Cycle 1!'
+
+- date: "2025-01"
+  text: 'I am excited to join UMass Boston and begin my PhD journey, working closely with Prof. Yinxin Wan.'

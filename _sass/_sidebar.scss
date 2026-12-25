@@ -111,6 +111,7 @@
 .author__content {
   display: table-cell;
   vertical-align: top;
+  flex: 1 1 120px; /* stay beside the avatar and wrap long text */
   padding-left: 10px;
   min-width: 120px;
   // padding-right: 25px;
@@ -262,6 +263,11 @@
 
   li {
     white-space: nowrap;
+
+    /* let long entries wrap instead of being clipped by the narrow sidebar */
+    @include breakpoint($large) {
+      white-space: normal;
+    }
   }
 
   a {
