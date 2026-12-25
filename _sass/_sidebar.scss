@@ -281,21 +281,17 @@
     text-decoration: none;
     border-radius: 8px;
 
-    /* icons without a brand color keep their own color, independent of the link text */
+    /* icons follow the link text instead of their brand colors */
     .fas,
-    .fa-researchgate {
-      color: $text-color;
+    .fab,
+    .ai {
+      color: inherit;
     }
 
     &:hover {
       color: $link-text-color-hover;
       background: $code-background-color;
       text-decoration: none;
-
-      .fas,
-      .fa-researchgate {
-        color: $info-color;
-      }
     }
   }
 }
@@ -305,7 +301,7 @@
   font-size: 1.75em;
   display: block;
   a {
-    color: $text-color; /* icon-only links */
+    color: $icon-color; /* icon-only links */
     text-decoration: none;
     &:hover {
       text-decoration: underline;
